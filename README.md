@@ -1,44 +1,56 @@
-# Airbnb Clustering Project
+# Airbnb Market Segmentation & Clustering Analysis
 
-This project performs clustering analysis on Airbnb data using K-Means clustering. It explores patterns in listings to identify distinct groups or categories of Airbnb properties.
+This repository contains an end-to-end data analysis and machine learning project focused on market segmentation of Airbnb listings using K-Means clustering. The analysis explores key spatial and numerical features across property listings to identify distinct market segments, customer personas, and pricing dynamics.
 
-## Project Structure
+## 📁 Repository Structure
 
-- `Kmeans_final.ipynb`: The main Jupyter Notebook containing the data analysis, clustering logic, and visualizations.
-- `requirements.txt`: List of Python dependencies required to run the notebook.
+```
+airbnb-market-segmentation-analysis/
+├── data/
+│   └── airbnb.csv             # Primary dataset containing Airbnb listing details
+├── notebook/
+│   └── Kmeans_final.ipynb     # Interactive Jupyter notebook for EDA, clustering, & geospatial analysis
+├── .gitattributes             # Git attributes file forcing Python classification for notebooks
+├── .gitignore                # Standard Python/Jupyter gitignore rules
+├── README.md                  # Project documentation
+└── requirements.txt           # Python dependencies needed for execution
+```
 
-## Installation
+## 🛠️ Installation & Setup
 
-1.  Clone this repository:
-    ```bash
-    git clone <repository-url>
-    cd <repository-folder>
-    ```
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/metharunvenkat-ctrl/airbnb-market-segmentation-analysis.git
+   cd airbnb-market-segmentation-analysis
+   ```
 
-2.  (Optional) Create a virtual environment:
-    ```bash
-    python -m venv venv
-    source venv/bin/activate  # On Windows use `venv\Scripts\activate`
-    ```
+2. **Create and activate a virtual environment (optional but recommended):**
+   ```bash
+   # On macOS/Linux
+   python3 -m venv venv
+   source venv/bin/activate
 
-3.  Install dependencies:
-    ```bash
-    pip install -r requirements.txt
-    ```
+   # On Windows
+   python -m venv venv
+   .\venv\Scripts\activate
+   ```
 
-## Usage
+3. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-1.  Start the Jupyter Notebook server:
-    ```bash
-    jupyter notebook
-    ```
+## 🚀 Execution & Usage
 
-2.  Open `Kmeans_final.ipynb` in your browser and run the cells to reproduce the analysis.
+1. Launch Jupyter Notebook server:
+   ```bash
+   jupyter notebook
+   ```
+2. Navigate to `notebook/Kmeans_final.ipynb` and execute the notebook cells to reproduce the exploratory data analysis, K-Means clustering model evaluation, and cluster visual maps.
 
-## Analysis Overview
+## 📊 Key Highlights & Analysis Pipeline
 
-The notebook covers:
-- Data Preprocessing: Cleaning and preparing the Airbnb dataset.
-- Feature Engineering: Selecting and transforming relevant features.
-- Clustering: Applying K-Means algorithm to group listings.
-- Visualization: Visualizing clusters using maps (Folium) and charts (Matplotlib/Seaborn).
+- **Data Preprocessing & Cleaning**: Handling missing values, feature selection, and data standardisation.
+- **Feature Engineering & Selection**: Identifying key attributes (price, location, availability, minimum nights, etc.) for segmentation.
+- **Clustering Analysis**: Applying K-Means algorithm, evaluating optimal clusters (Elbow Method & Silhouette Scores).
+- **Geospatial & Feature Visualization**: Mapping listing distributions and cluster profiles using Folium, Matplotlib, and Seaborn.
